@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "run_id": "01a28572-d393-7acb-bf89-fc0470ac43c8",
+  "refreshed_at": "2026-12-17T19:22:03.375275329Z",
+  "nudged_at": "2026-12-17T19:13:48.617Z",
+  "period": "December 10 – 17, 2026",
+  "window": {
+    "from": "2026-12-10",
+    "to": "2026-12-17",
+    "visits": 25
+  },
+  "reports": [],
+  "steps": [
+    {
+      "id": "client-journey-test-from-my-zone",
+      "lane": "polish",
+      "title": "Link the Client Journey test from My Zone",
+      "status": "open",
+      "problem": "Stylists ready to move up can't find their level test in Growth",
+      "cause": "My Zone tells a stylist who held green all quarter to let Bettina know, but the test every level move needs is linked only from the Bootcamp lessons.",
+      "kind": "change",
+      "source": "code",
+      "target": {
+        "metric": "Stylists moved up a level each quarter",
+        "window_days": 45
+      },
+      "cta": "Add a level test button",
+      "change": "Put it beside the green-quarter message in My Zone, so stylists can take their next-level test.",
+      "message": "In Sanctuary Growth, My Zone tells a stylist who held green for a whole quarter to let Bettina know, but the Client Journey test that every promotion needs is only linked from the Bootcamp page. Add a button to take the Client Journey test for the next level right beside that green-quarter message, and also on the My Zone tab for anyone whose level has a next level. This is step client-journey-test-from-my-zone in .lovable/north-star/next-steps.json.",
+      "context": "Found in the code, not in visit counts: the app had 25 visits from 2026-12-10 to 2026-12-17 (too few to read where visits stop; 1 visit opened Growth). Promoting a stylist requires a fresh passing Client Journey advancement test for their current level to the next one; the only link to that test sits on the Bootcamp page under 'AFTER THE BLOWOUT LESSONS'. The quarterly result in My Zone reads \"🎉 You held green for the whole quarter! Let Bettina know you're ready so she can review you for advancing.\" Q4 2026 ends on December 31."
+    },
+    {
+      "id": "ready-for-review-in-team-progress",
+      "lane": "polish",
+      "title": "Show who held green all quarter in Team progress",
+      "status": "open",
+      "problem": "You can't see which stylists held green for a full quarter",
+      "cause": "Team progress in Sanctuary Growth shows only each stylist's current zones, so someone who held green all quarter is noticed only if they tell you.",
+      "kind": "change",
+      "source": "code",
+      "target": {
+        "metric": "Stylists moved up a level each quarter",
+        "window_days": 45
+      },
+      "cta": "Flag who's ready to move up",
+      "change": "Mark finished all-green quarters and test status in Team progress, so you can review and promote.",
+      "message": "In the owner's Sanctuary Growth page, Team progress shows each stylist's current zones but not whether they held green for a whole finished quarter, which is what makes them ready to be reviewed for a level move. Add a clear 'ready for review' mark for each stylist whose last finished quarter was green on every number, with whether they have a fresh passing Client Journey test, and a link to Client Journey & levels to promote them. This is step ready-for-review-in-team-progress in .lovable/north-star/next-steps.json.",
+      "context": "Found in the code, not in visit counts: 25 visits from 2026-12-10 to 2026-12-17, too few to read where visits stop. The quarter results (all three months finished, every number's average green) are already worked out for each stylist's own My Zone tab and for the Growth coach, but the owner's Team progress list does not show them. The Client Journey & levels page already shows each stylist's test status and the Promote button. Q4 2026 ends on December 31."
+    }
+  ]
+}
